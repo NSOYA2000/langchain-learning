@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(brew unlink *)",
+      "Bash(brew link *)",
+      "Bash(python3.13 --version)",
+      "Read(//opt/homebrew/bin/**)",
+      "Bash(ln -sf /opt/homebrew/bin/python3.13 /opt/homebrew/bin/python3)",
+      "Bash(ln -sf /opt/homebrew/bin/pip3.13 /opt/homebrew/bin/pip3)",
+      "Bash(pip3 --version)",
+      "Read(//opt/homebrew/Cellar/python@3.13/3.13.13_1/Frameworks/Python.framework/Versions/3.13/bin/**)",
+      "Bash(ln *)",
+      "Bash(python *)",
+      "Bash(pip list *)",
+      "Bash(pip --version)",
+      "Bash(python3.13 *)",
+      "Bash(env)",
+      "Bash(scutil --proxy)",
+      "Bash(networksetup -listallnetworkservices)",
+      "Bash(launchctl getenv *)",
+      "Bash(plutil -p ~/Library/Preferences/com.west2online.ClashX.plist)",
+      "Bash(ps -eo ppid,args)"
+    ]
+  }
+}
